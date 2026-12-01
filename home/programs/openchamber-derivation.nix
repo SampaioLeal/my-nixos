@@ -1,12 +1,11 @@
-# https://github.com/openchamber/openchamber/releases/download/v2.5.3/OpenChamber-2.5.3-linux-x86_64.AppImage
 
 { pkgs, ... }: let
   pname = "openchamber";
   version = "2.5.3";
 
   src = pkgs.fetchurl {
-    url = "https://github.com/openchamber/openchamber/releases/download/v2.5.3/OpenChamber-2.5.3-linux-x86_64.AppImage";
-    hash = "sha256-wDSorfUq9bxQ+Z3OmU1wFZdBB00MQmb0VrcPWbyB3jI=";
+    url = "https://github.com/openchamber/openchamber/releases/download/v2.8.2/OpenChamber-2.8.2-linux-x86_64.AppImage";
+    hash = "sha256-VlGcTHMB+GxY5LF5JWkCcfksfZsbfnmxzgWqOL3gGyM=";
   };
   appimageContents = pkgs.appimageTools.extract {inherit pname version src;};
 in
