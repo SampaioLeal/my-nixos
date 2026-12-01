@@ -6,6 +6,7 @@
 }:
 let
   openchamber = import ./openchamber-derivation.nix { inherit pkgs; };
+  photocraft = import ./photocraft-derivation.nix { inherit pkgs; };
 in
 {
   imports = [
@@ -16,6 +17,7 @@ in
 
   home.packages = [
     openchamber
+    photocraft
   ];
 
   programs = {
