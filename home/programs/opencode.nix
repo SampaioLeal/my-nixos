@@ -13,7 +13,16 @@
     };
 
     settings = {
-      provider = { };
+      provider = {
+        claude-agent = {
+          settings = {
+            baseURL = "https://llm-proxy.example.com/anthropic";
+          };
+          headers = {
+            "X-Gateway-Tenant" = "engineering";
+          };
+        };
+      };
       plugin = [
         "superpowers@git+https://github.com/obra/superpowers.git"
         "ponytail@git+https://github.com/DietrichGebert/ponytail.git"
