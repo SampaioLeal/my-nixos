@@ -10,6 +10,7 @@ let
 in
 {
   imports = [
+    ./claude-code.nix
     ./eza.nix
     ./obsidian.nix
     ./opencode.nix
