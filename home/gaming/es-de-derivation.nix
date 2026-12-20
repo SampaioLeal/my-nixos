@@ -3,7 +3,7 @@
   version = "3.5.0";
 
   src = pkgs.fetchurl {
-    url = "https://gitlab.com/es-de/emulationstation-de/-/package_files/357718352/download";
+    url = "https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage";
     hash = "sha256-q8KZmhI4X4V3W9P5hvqJHHa2nfN5H3wS5MeDzzw2MPU=";
   };
   appimageContents = pkgs.appimageTools.extract {inherit pname version src;};
