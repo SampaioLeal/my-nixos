@@ -25,7 +25,7 @@
     pkgs.awscli2
     pkgs.ssm-session-manager-plugin
     pkgs.opencode-desktop
-    pkgs.jetbrains.idea
+    pkgs.intellij-idea
     pkgs.beekeeper-studio
   ];
 }
