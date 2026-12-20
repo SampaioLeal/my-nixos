@@ -96,7 +96,6 @@
         in
         {
           Personal = {
-            id = "f6a2bc83-520f-4622-8399-0c2ed90c8774";
             position = 1000;
             icon = "😎";
             container = containers.Personal.id;
@@ -114,10 +113,37 @@
                 }
               ];
             };
+
+            pins = {
+              Calendar = {
+                url = "https://calendar.google.com/calendar/u/0/r";
+                isEssential = true;
+                position = 101;
+              };
+              Gmail = {
+                url = "https://gmail.com/";
+                isEssential = true;
+                position = 102;
+              };
+              Gemini = {
+                url = "https://gemini.google.com/app";
+                isEssential = true;
+                position = 103;
+              };
+              Keep = {
+                url = "https://keep.google.com";
+                isEssential = true;
+                position = 104;
+              };
+              WhatsApp = {
+                url = "https://web.whatsapp.com/";
+                isEssential = true;
+                position = 105;
+              };
+            };
           };
 
           Work = {
-            id = "684dff1f-2c6d-4890-a0b1-513c06212d52";
             position = 2000;
             icon = "💼";
             container = containers.Work.id;
@@ -135,48 +161,29 @@
               opacity = 0.7;
               texture = 0.0;
             };
-          };
-        };
 
-      pins =
-        let
-          containers = config.programs.zen-browser.profiles.sampaiol.containers;
-        in
-        {
-          Calendar = {
-            id = "b75e8db1-d3b1-41ea-a46b-8778e3536fd4";
-            container = containers.Personal.id;
-            url = "https://calendar.google.com/calendar/u/0/r";
-            isEssential = true;
-            position = 101;
-          };
-          Gmail = {
-            id = "8590604c-ec6b-47e4-8bdd-96274ae9ebda";
-            container = containers.Personal.id;
-            url = "https://gmail.com/";
-            isEssential = true;
-            position = 102;
-          };
-          Gemini = {
-            id = "5acab064-312e-4f14-ac43-830ec9afb172";
-            container = containers.Personal.id;
-            url = "https://gemini.google.com/app";
-            isEssential = true;
-            position = 103;
-          };
-          Keep = {
-            id = "444c6d28-070d-476c-9f1a-72f651866b47";
-            container = containers.Personal.id;
-            url = "https://keep.google.com";
-            isEssential = true;
-            position = 104;
-          };
-          WhatsApp = {
-            id = "6a7fa275-01ca-4728-b3d6-c44e9b826c5d";
-            container = containers.Personal.id;
-            url = "https://web.whatsapp.com/";
-            isEssential = true;
-            position = 105;
+            pins = {
+              Instagram = {
+                url = "https://www.instagram.com/zapurbano.com.br";
+                isEssential = true;
+                position = 101;
+              };
+              ProtonMail = {
+                url = "https://mail.proton.me/u/1/inbox";
+                isEssential = true;
+                position = 102;
+              };
+              Stripe = {
+                url = "https://dashboard.stripe.com";
+                isEssential = true;
+                position = 103;
+              };
+              AWS = {
+                url = "https://us-east-1.console.aws.amazon.com/console/home";
+                isEssential = true;
+                position = 104;
+              };
+            };
           };
         };
     };
