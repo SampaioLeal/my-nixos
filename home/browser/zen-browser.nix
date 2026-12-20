@@ -117,26 +117,31 @@
             pins = {
               Calendar = {
                 url = "https://calendar.google.com/calendar/u/0/r";
+                container = containers.Personal.id;
                 isEssential = true;
                 position = 101;
               };
               Gmail = {
                 url = "https://gmail.com/";
+                container = containers.Personal.id;
                 isEssential = true;
                 position = 102;
               };
               Gemini = {
                 url = "https://gemini.google.com/app";
+                container = containers.Personal.id;
                 isEssential = true;
                 position = 103;
               };
               Keep = {
                 url = "https://keep.google.com";
+                container = containers.Personal.id;
                 isEssential = true;
                 position = 104;
               };
               WhatsApp = {
                 url = "https://web.whatsapp.com/";
+                container = containers.Personal.id;
                 isEssential = true;
                 position = 105;
               };
@@ -165,27 +170,34 @@
             pins = {
               Instagram = {
                 url = "https://www.instagram.com/zapurbano.com.br";
+                container = containers.Work.id;
                 isEssential = true;
-                position = 101;
+                position = 201;
               };
               ProtonMail = {
                 url = "https://mail.proton.me/u/1/inbox";
+                container = containers.Work.id;
                 isEssential = true;
-                position = 102;
+                position = 202;
               };
               Stripe = {
                 url = "https://dashboard.stripe.com";
+                container = containers.Work.id;
                 isEssential = true;
-                position = 103;
+                position = 203;
               };
               AWS = {
                 url = "https://us-east-1.console.aws.amazon.com/console/home";
+                container = containers.Work.id;
                 isEssential = true;
-                position = 104;
+                position = 204;
               };
             };
           };
         };
+
+      pinsForce = true;
+      pinsForceAction = "demote";
     };
   };
 }
