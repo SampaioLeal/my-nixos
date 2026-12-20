@@ -6,7 +6,6 @@
 }:
 let
   emulationstation-de = import ./es-de-derivation.nix { inherit pkgs; };
-  epic-games-launcher = import ./epic-games-launcher.nix { inherit pkgs; };
   themes = import ./es-de-themes.nix;
   themeFiles = lib.mapAttrs' (
     name: theme:
@@ -22,10 +21,9 @@ in
     pkgs.mangohud
     pkgs.hydralauncher
     pkgs.heroic
+    pkgs.epic-games-launcher
 
     emulationstation-de
-
-    epic-games-launcher
   ];
 
   home.sessionVariables = {
