@@ -8,8 +8,10 @@
       tools = {
         node = {
           version = "lts";
-          postinstall = "corepack enable";
         };
+        npm = "12";
+        pnpm = "12";
+        yarn = "4";
         deno = "2";
       };
 
